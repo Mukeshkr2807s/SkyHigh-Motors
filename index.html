@@ -24,6 +24,7 @@ nav a:hover{color:var(--gold)}
 .hero{background:linear-gradient(90deg,rgba(6,30,26,.85),rgba(6,30,26,.35)),url("Hero_Background_Image.jpg") center/cover no-repeat,#123c36;color:#fff;min-height:80vh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:80px 6%;border-bottom:8px solid var(--gold)}
 .hero h1{font-size:clamp(2.2rem,6vw,4rem);max-width:16ch}
 .hero p{max-width:50ch;margin:16px 0 28px;font-size:1.15rem}
+.logo img{height:44px;width:auto;border-radius:6px}
 .btn{display:inline-block;background:var(--gold);color:#14302c;border:0;border-radius:6px;padding:12px 28px;font:600 1rem Mukta,sans-serif;text-decoration:none;cursor:pointer}
 .btn:disabled{opacity:.6}
 section{padding:64px 6%}
@@ -63,12 +64,10 @@ footer{background:var(--pine);color:#fff;padding:40px 6%}
 <body>
 
 <header>
-  <a class="logo" href="#home">
-    <!-- Replace this SVG with <img src="Images/logo.png" height="40" alt=""> -->
-    <!-- svg width="40" height="32" viewBox="0 0 40 32" aria-hidden="true"><path d="M0 30L14 6l7 12 5-8 14 20z" fill="#f2a81d"/></svg -->
-    <img src="Images/logo.jpg">
-    SkyHigh Motors
-  </a>
+ <a class="logo" href="#home">
+  <img src="images/logo.jpg" alt="SkyHigh Motors logo" height="44">
+  <span>SkyHigh Motors</span>
+</a>
   <button id="menu" aria-expanded="false">Menu</button>
   <nav id="nav">
     <a href="#home">Home</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#about">About</a><a href="#contact">Contact Us</a>
