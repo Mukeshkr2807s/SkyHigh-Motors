@@ -17,6 +17,8 @@ img{display:block;max-width:100%}
 a{color:inherit}
 header{position:sticky;top:0;z-index:5;background:var(--pine);color:#fff;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;padding:12px 6%}
 /* .logo{display:flex;align-items:center;gap:10px;font-size:1.3rem;text-decoration:none} */
+.logo{display:flex;align-items:center;gap:10px;font-size:1.3rem;text-decoration:none}
+.logo img{height:44px;width:auto;object-fit:contain;background:#fff;padding:3px 6px;border-radius:6px}
 nav{display:flex;gap:26px}
 nav a{text-decoration:none}
 nav a:hover{color:var(--gold)}
@@ -24,7 +26,7 @@ nav a:hover{color:var(--gold)}
 .hero{background:linear-gradient(90deg,rgba(6,30,26,.85),rgba(6,30,26,.35)),url("Hero_Background_Image.jpg") center/cover no-repeat,#123c36;color:#fff;min-height:80vh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:80px 6%;border-bottom:8px solid var(--gold)}
 .hero h1{font-size:clamp(2.2rem,6vw,4rem);max-width:16ch}
 .hero p{max-width:50ch;margin:16px 0 28px;font-size:1.15rem}
-.logo img{height:44px;width:auto;border-radius:6px}
+/* .logo img{height:44px;width:auto;border-radius:6px} */
 .btn{display:inline-block;background:var(--gold);color:#14302c;border:0;border-radius:6px;padding:12px 28px;font:600 1rem Mukta,sans-serif;text-decoration:none;cursor:pointer}
 .btn:disabled{opacity:.6}
 section{padding:64px 6%}
@@ -65,7 +67,7 @@ footer{background:var(--pine);color:#fff;padding:40px 6%}
 
 <header>
  <a class="logo" href="#home">
-  <img src="images/logo.jpg.jpg" alt="SkyHigh Motors logo" height="44">
+  <img src="Images/logo.jpg.jpg" alt="SkyHigh Motors logo">
   <span>SkyHigh Motors</span>
 </a>
   <button id="menu" aria-expanded="false">Menu</button>
